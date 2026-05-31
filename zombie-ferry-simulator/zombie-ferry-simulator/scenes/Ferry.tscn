@@ -1,0 +1,296 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ferry.gd" id="1"]
+
+[node name="Ferry" type="Node2D"]
+script = ExtResource("1")
+
+[node name="ShadowLayer" type="TileMapLayer" parent="."]
+z_index = -2
+z_as_relative = true
+
+[node name="DeckLayer" type="TileMapLayer" parent="."]
+z_index = -1
+z_as_relative = true
+
+[node name="DeckInset" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-286, -146, 286, -146, 286, 146, -286, 146)
+color = Color(0.22, 0.28, 0.33, 1)
+
+[node name="DeckPlankA" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-276, -104, 276, -104, 276, -98, -276, -98)
+color = Color(0.72, 0.77, 0.72, 0.15)
+
+[node name="DeckPlankB" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-276, -36, 276, -36, 276, -30, -276, -30)
+color = Color(0.72, 0.77, 0.72, 0.15)
+
+[node name="DeckPlankC" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-276, 32, 276, 32, 276, 38, -276, 38)
+color = Color(0.72, 0.77, 0.72, 0.15)
+
+[node name="DeckPlankD" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-276, 100, 276, 100, 276, 106, -276, 106)
+color = Color(0.72, 0.77, 0.72, 0.15)
+
+[node name="RailingLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-310, -170, -296, -170, -296, 170, -310, 170)
+color = Color(0.44, 0.48, 0.5, 1)
+
+[node name="RailingRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(296, -170, 310, -170, 310, 170, 296, 170)
+color = Color(0.44, 0.48, 0.5, 1)
+
+[node name="RailingTop" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-310, -170, 310, -170, 310, -158, -310, -158)
+color = Color(0.39, 0.43, 0.46, 1)
+
+[node name="RailingBottom" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-310, 158, 310, 158, 310, 170, -310, 170)
+color = Color(0.39, 0.43, 0.46, 1)
+
+[node name="EntryZoneLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-310, -22, -296, -22, -296, 22, -310, 22)
+color = Color(0.83, 0.87, 0.8, 0.45)
+
+[node name="EntryZoneRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(296, -22, 310, -22, 310, 22, 296, 22)
+color = Color(0.83, 0.87, 0.8, 0.45)
+
+[node name="PortWarningStripeTop" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-286, -120, -254, -120, -242, -108, -274, -108)
+color = Color(0.96, 0.76, 0.2, 0.9)
+
+[node name="PortWarningStripeBottom" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-286, 108, -254, 108, -242, 120, -274, 120)
+color = Color(0.96, 0.76, 0.2, 0.9)
+
+[node name="StarboardWarningStripeTop" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(254, -120, 286, -120, 274, -108, 242, -108)
+color = Color(0.96, 0.76, 0.2, 0.9)
+
+[node name="StarboardWarningStripeBottom" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(254, 108, 286, 108, 274, 120, 242, 120)
+color = Color(0.96, 0.76, 0.2, 0.9)
+
+[node name="CenterWalkway" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-34, -146, 34, -146, 34, 146, -34, 146)
+color = Color(0.76, 0.82, 0.78, 0.08)
+
+[node name="WalkwayLineTop" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-34, -70, 34, -70, 34, -66, -34, -66)
+color = Color(0.92, 0.95, 0.9, 0.18)
+
+[node name="WalkwayLineBottom" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-34, 66, 34, 66, 34, 70, -34, 70)
+color = Color(0.92, 0.95, 0.9, 0.18)
+
+[node name="CabinBackWall" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-272, -138, 272, -138, 272, -76, -272, -76)
+color = Color(0.3, 0.35, 0.4, 0.9)
+
+[node name="CabinBackWallShade" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-272, -82, 272, -82, 272, -76, -272, -76)
+color = Color(0.08, 0.1, 0.14, 0.42)
+
+[node name="WindowBand" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-260, -132, 260, -132, 260, -92, -260, -92)
+color = Color(0.1, 0.16, 0.24, 0.66)
+
+[node name="WindowFrameLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-180, -132, -174, -132, -174, -92, -180, -92)
+color = Color(0.66, 0.72, 0.76, 0.32)
+
+[node name="WindowFrameCenter" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-3, -132, 3, -132, 3, -92, -3, -92)
+color = Color(0.66, 0.72, 0.76, 0.32)
+
+[node name="WindowFrameRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(174, -132, 180, -132, 180, -92, 174, -92)
+color = Color(0.66, 0.72, 0.76, 0.32)
+
+[node name="WindowLightStripLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-244, -128, -120, -128, -120, -122, -244, -122)
+color = Color(0.96, 0.9, 0.74, 0.18)
+
+[node name="WindowLightStripCenter" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-58, -128, 58, -128, 58, -122, -58, -122)
+color = Color(0.96, 0.9, 0.74, 0.18)
+
+[node name="WindowLightStripRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(120, -128, 244, -128, 244, -122, 120, -122)
+color = Color(0.96, 0.9, 0.74, 0.18)
+
+[node name="PortInnerWall" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-296, -146, -276, -146, -276, 146, -296, 146)
+color = Color(0.34, 0.38, 0.43, 0.85)
+
+[node name="StarboardInnerWall" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(276, -146, 296, -146, 296, 146, 276, 146)
+color = Color(0.34, 0.38, 0.43, 0.85)
+
+[node name="CabinFrontTop" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-130, -78, 130, -78, 130, -64, -130, -64)
+color = Color(0.42, 0.47, 0.51, 0.86)
+
+[node name="CabinPillarLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-116, -76, -104, -76, -104, -24, -116, -24)
+color = Color(0.48, 0.53, 0.58, 0.86)
+
+[node name="CabinPillarRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(104, -76, 116, -76, 116, -24, 104, -24)
+color = Color(0.48, 0.53, 0.58, 0.86)
+
+[node name="CeilingLampLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-82, -72, -26, -72, -26, -66, -82, -66)
+color = Color(0.98, 0.92, 0.78, 0.32)
+
+[node name="CeilingLampRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(26, -72, 82, -72, 82, -66, 26, -66)
+color = Color(0.98, 0.92, 0.78, 0.32)
+
+[node name="ForwardDeckMark" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-22, -18, 22, -18, 22, 18, -22, 18)
+color = Color(0.04, 0.05, 0.08, 0.18)
+
+[node name="BenchTopLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-250, -152, -138, -152, -138, -128, -250, -128)
+color = Color(0.46, 0.3, 0.19, 1)
+
+[node name="BenchTopLeftSeat" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-250, -152, -138, -152, -138, -144, -250, -144)
+color = Color(0.58, 0.39, 0.24, 1)
+
+[node name="BenchTopRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(138, -152, 250, -152, 250, -128, 138, -128)
+color = Color(0.46, 0.3, 0.19, 1)
+
+[node name="BenchTopRightSeat" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(138, -152, 250, -152, 250, -144, 138, -144)
+color = Color(0.58, 0.39, 0.24, 1)
+
+[node name="BenchBottomLeft" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-250, 128, -138, 128, -138, 152, -250, 152)
+color = Color(0.46, 0.3, 0.19, 1)
+
+[node name="BenchBottomLeftSeat" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-250, 144, -138, 144, -138, 152, -250, 152)
+color = Color(0.58, 0.39, 0.24, 1)
+
+[node name="BenchBottomRight" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(138, 128, 250, 128, 250, 152, 138, 152)
+color = Color(0.46, 0.3, 0.19, 1)
+
+[node name="BenchBottomRightSeat" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(138, 144, 250, 144, 250, 152, 138, 152)
+color = Color(0.58, 0.39, 0.24, 1)
+
+[node name="LifebuoyLeftOuter" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-308, -42, -296, -42, -296, -30, -308, -30)
+color = Color(1, 0.43, 0.27, 1)
+
+[node name="LifebuoyLeftInner" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(-305, -39, -299, -39, -299, -33, -305, -33)
+color = Color(0.95, 0.95, 0.92, 1)
+
+[node name="LifebuoyRightOuter" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(296, -42, 308, -42, 308, -30, 296, -30)
+color = Color(1, 0.43, 0.27, 1)
+
+[node name="LifebuoyRightInner" type="Polygon2D" parent="."]
+z_index = 0
+z_as_relative = true
+polygon = PackedVector2Array(299, -39, 305, -39, 305, -33, 299, -33)
+color = Color(0.95, 0.95, 0.92, 1)
